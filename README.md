@@ -10,7 +10,7 @@
 - 🔧 **Engenharia de Dados** - Construindo pipelines robustos e escaláveis
 - 📱 **Desenvolvimento Mobile** - Experimentando Flutter com foco em aplicações de dados
 - 🌱 Sempre aprendendo e explorando novas tecnologias
-- 💬 Apaixonado por Python, SQL, Flutter (experimental) e Engenharia de Dados
+- 💬 Apaixonado por Python, SQL, e Engenharia de Dados
 
 ---
 
@@ -32,9 +32,9 @@
 </p>
 
 ### **Mobile Development**
-<p align="left">
+<!-- <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="flutter" width="50" height="50" style="margin-right: 10px;"/>
-</p>
+</p> -->
 
 ---
 
