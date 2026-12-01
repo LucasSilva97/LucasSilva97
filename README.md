@@ -1,5 +1,5 @@
 <h1 align="center">Olá 👋, Eu sou Lucas Santana</h1>
-<h3 align="center">Data Analyst | Data Engineer | Mobile Developer (Flutter)</h3>
+<h3 align="center">Data Analyst | Data Engineer | Python Developer</h3>
 <p align="center">Em busca de desafios inovadores na área de dados e desenvolvimento mobile 🚀</p>
 
 ---
